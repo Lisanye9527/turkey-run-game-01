@@ -1,0 +1,1 @@
+[{"name":"1-title.png","query":"?seed=42"},{"name":"2-play.png","query":"?demo=play&seed=42"},{"name":"3-caught.png","query":"?demo=end&seed=42"},{"name":"4-escaped.png","query":"?demo=win&seed=42"}]
